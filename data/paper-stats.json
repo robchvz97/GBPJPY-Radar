@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T06:45:54.260Z",
+  "updatedAt": "2026-12-04T15:24:35.550Z",
   "totalSignals": 26,
-  "open": 1,
-  "closedValid": 25,
-  "wins": 4,
+  "open": 0,
+  "closedValid": 26,
+  "wins": 5,
   "losses": 21,
   "ambiguous": 0,
-  "winRatePct": 16,
-  "totalR": -13,
-  "expectancyR": -0.52,
-  "profitFactor": 0.38,
+  "winRatePct": 19.23,
+  "totalR": -11,
+  "expectancyR": -0.423,
+  "profitFactor": 0.48,
   "maxLossStreak": 6,
   "simulatedRiskPerTradePct": 1,
-  "simulatedBalanceFrom100": 87.65,
-  "simulatedReturnPct": -12.35
+  "simulatedBalanceFrom100": 89.4,
+  "simulatedReturnPct": -10.6
 }
