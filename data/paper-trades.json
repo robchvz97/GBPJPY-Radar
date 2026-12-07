@@ -570,5 +570,27 @@
     "r": 2,
     "closedAt": "2026-12-04T07:20:00.000Z",
     "source": "GBPJPY Radar"
+  },
+  {
+    "id": "BUY_2026-12-07T18:15:00.000Z",
+    "signalKey": "BUY_2026-12-07T18:15:00.000Z",
+    "pair": "GBP/JPY",
+    "side": "BUY",
+    "entry": 208.431,
+    "sl": 208.222,
+    "tp": 208.849,
+    "rr": 2,
+    "riskPips": 20.9,
+    "candleTime": "2026-12-07T18:15:00.000Z",
+    "detectedAt": "2026-12-07T18:21:20.558Z",
+    "trend15m": "BULLISH",
+    "structure": "HH/HL",
+    "support": 208.252,
+    "resistance": 208.485,
+    "confluence": "3/3",
+    "result": "OPEN",
+    "r": null,
+    "closedAt": null,
+    "source": "GBPJPY Radar"
   }
 ]
