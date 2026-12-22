@@ -610,9 +610,9 @@
     "support": 206.497,
     "resistance": 206.576,
     "confluence": "3/3",
-    "result": "OPEN",
-    "r": null,
-    "closedAt": null,
+    "result": "LOSS",
+    "r": -1,
+    "closedAt": "2026-12-21T23:00:00.000Z",
     "source": "GBPJPY Radar"
   }
 ]
