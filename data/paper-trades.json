@@ -658,5 +658,27 @@
     "r": 2,
     "closedAt": "2026-12-29T01:20:00.000Z",
     "source": "GBPJPY Radar"
+  },
+  {
+    "id": "SELL_2026-12-31T10:45:00.000Z",
+    "signalKey": "SELL_2026-12-31T10:45:00.000Z",
+    "pair": "GBP/JPY",
+    "side": "SELL",
+    "entry": 206.741,
+    "sl": 206.877,
+    "tp": 206.469,
+    "rr": 2,
+    "riskPips": 13.6,
+    "candleTime": "2026-12-31T10:45:00.000Z",
+    "detectedAt": "2026-12-31T10:50:09.962Z",
+    "trend15m": "BEARISH",
+    "structure": "LH/LL",
+    "support": 206.608,
+    "resistance": 206.847,
+    "confluence": "3/3",
+    "result": "OPEN",
+    "r": null,
+    "closedAt": null,
+    "source": "GBPJPY Radar"
   }
 ]
